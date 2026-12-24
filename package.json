@@ -1,0 +1,10 @@
+{
+  "name": "school-management-system",
+  "version": "4.0.0",
+  "description": "Online school management system: admin, teacher, parent, student and bursar portals",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "seed": "node seed.js", "seed:modules": "node seed-modules.js", "test": "node test.js && node test-modules.js && node test-modules2.js && node test-modules3.js && node test-modules4.js && node test-modules5.js && node test-modules6.js && node test-modules7.js && node test-modules8.js && node test-modules9.js && node test-modules10.js && node test-modules11.js && node test-modules12.js" },
+  "engines": { "node": ">=22.13" },
+  "dependencies": { "express": "^4.21.2" },
+  "license": "UNLICENSED"
+}
